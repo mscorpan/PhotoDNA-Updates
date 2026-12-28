@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package": "md.scorpan.photodna",
-  "versionCode": 6,
-  "versionName": "0.4.2",
-  "apk": "PhotoDNA_Studio_v0.4.2.apk",
-  "size": 3515504,
-  "sha256": "65b2f01eda8722fd8409e5191d47a2a17a1a9f6c68236cb0e47c861689b7a60a",
-  "notes": "Look Match pentru tabletă: referință și simulare aliniate la aceeași înălțime, cu cadre egale. Redare detaliată din fotografia sursă până la 2048 px, în loc de imaginea de analiză de 320 px. Preseturile și actualizarea automată sunt păstrate."
+  "versionCode": 7,
+  "versionName": "0.4.3",
+  "apk": "PhotoDNA_Studio_v0.4.3.apk",
+  "size": 3515575,
+  "sha256": "a2396f6a7a5c1867516aa009da08a80510e9c23756d7a4a0f8678450b4687bd6",
+  "notes": "Look Match: referința și simularea rămân fixate la derularea setărilor, cu dimensiune adaptată ecranului tabletei. Buton Fixate/Fixează permite deblocarea. Redarea detaliată și preseturile existente sunt păstrate."
 }

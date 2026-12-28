@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package": "md.scorpan.photodna",
-  "versionCode": 7,
-  "versionName": "0.4.3",
-  "apk": "PhotoDNA_Studio_v0.4.3.apk",
-  "size": 3515575,
-  "sha256": "a2396f6a7a5c1867516aa009da08a80510e9c23756d7a4a0f8678450b4687bd6",
-  "notes": "Look Match: referința și simularea rămân fixate la derularea setărilor, cu dimensiune adaptată ecranului tabletei. Buton Fixate/Fixează permite deblocarea. Redarea detaliată și preseturile existente sunt păstrate."
+  "versionCode": 8,
+  "versionName": "0.4.4",
+  "apk": "PhotoDNA_Studio_v0.4.4.apk",
+  "size": 3515645,
+  "sha256": "a1fa47cbf6f3cca909f373fa057502fa1369ca3a8436c8369bc061d2a7eb2429",
+  "notes": "Meniu lateral pliabil cu iconițe; imaginile se măresc când meniul este restrâns. Comparația rămâne fixată, fără butonul Fixate."
 }

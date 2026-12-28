@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "0.4.5",
-  "package": "PhotoDNA_Studio_Windows_Setup_v0.4.5.exe",
-  "size": 3713536,
-  "sha256": "9f03f4027a3ee07eae404dd5421f6fc2a318d2b3e9bcec482780eb08d4606af6",
-  "notes": "Interfață ultrawide: lățime adaptată monitorului, fotografii mult mai mari și setările rețetei în dreapta; comparația rămâne fixată. Optimizat la 3440×1440.",
-  "signature": "eQtVVpL31ChgsX0WBrY7KMiVoEnXUzPg67fOkPOcFygTM2RZHGGLtPeljZ07fYMcHYqcPHbxaCGUcGC3KKazGh0AWm48WtBW8q4MyduFuq+7W2HCJqFW/GmEbb32gSGCQswiO4XPRoapQhrF/cmulE7BmJyNLmycM76VWn50f9j0XsDcvpeW/IfUi2ZhclbHAfl3yn3LKJFUxFKzk7DmblJYJ1VV67LzBgAya5IXPztGwh9ZXQp3AoUyYF5FAFaTgY50inWtbXvfjCNTvk4KZJDpUgzvcKcg8XeV+QS3All0fOqpqhJZeoP36TbNV6NU489JPuPEkwI86U6m1uvSgtOb8KUZr4O7rRR8TQHOictad8VrfnCjX1pX1XDhE4UxEtx7ipgAgjkB161osG/Rg7Mag5d/MR3l0ZmG40iIrj+ErbK3DzgB2nfRckVlTUiUHZqi7JCRStjqod72b3XVSVvLqDJe1QQFCuLycEVBJ6k4rmEPSoK27f7eE78YIh2v"
+  "versionCode": 10,
+  "versionName": "0.4.6",
+  "package": "PhotoDNA_Studio_Windows_Setup_v0.4.6.exe",
+  "size": 3720704,
+  "sha256": "4d63c3e6fc45e58d4ae1db3d3ab8b1d39c346390de2ca88afa67a4be1ab443e4",
+  "notes": "Bara de titlu intunecata, integrata in tema PhotoDNA. Instalator Windows robust: asteapta fisierele ocupate, inlocuire individuala, copie de siguranta si restaurare la eroare. Layout ultrawide inclus.",
+  "signature": "wRuerrq1/SDkOAN7qE8ZwCUSUytWaTh8xzWEbGb3tQJHfPWwIwAxTLq8604LfIQ3XMfJQB8E4Fdk9hoGqd2g3Yo3xJ91jjbnegvADZoORBhfsVXNQ5iAdEg0oIgFIxM4hR1FnjesdbBcbcRvbkTPFIX0fJID+06NlOd9eEtT/vd0t4H4ZM1BWX6KAwOW+0pG4aBo1OsNgpaeQ1Zx+1pSZeN3n3RBGOYnUoV8Iszifnav09aSdpvMGlIKW3yiHsgAwPORyZCmVg61YMkOY0UckaiH311VffXyc6gIKt7dUGImUEiR/gupYguz1MLdY5K0EPRz7PZVlW+ably2MfwgwCyIVrWac9JONf3r8uZeIqs9Bz8+PL5OBHuuXuSFGSyRu5k6Tfb8ONPP3HzHb7KtrJ0dCsjgf7/PhI7jrmzJE2cRQyM89fxx0t8I1iZGNWNECwkVPwev4gTtMLADHAxR4FWP1R0XhBG1TlLZLK4AAwkxqyErPFXhT0UO3KYTSEUm"
 }

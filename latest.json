@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "package": "md.scorpan.photodna",
+  "versionCode": 4,
+  "versionName": "0.4.0",
+  "apk": "PhotoDNA_Studio_v0.4.0.apk",
+  "size": 3511408,
+  "sha256": "6299891dbbc98031853be6f3ca9057a08afe63018c2bbcce563e48e1b86555a1",
+  "notes": "Verificare și descărcare automată a actualizărilor la pornire. Instalare din aplicație, cu păstrarea preseturilor locale. Verificare SHA-256 și semnătură."
+}

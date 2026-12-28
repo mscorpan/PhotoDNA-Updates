@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package": "md.scorpan.photodna",
-  "versionCode": 5,
-  "versionName": "0.4.1",
-  "apk": "PhotoDNA_Studio_v0.4.1.apk",
-  "size": 3511408,
-  "sha256": "95f47a385486095dca309875ed4c516a69ff3dd963f74568832d32581303995a",
-  "notes": "Actualizări automate la pornire și la reluarea aplicației după șase ore. Compatibilitate îmbunătățită la validarea APK-ului înainte de instalare. Preseturile rămân locale."
+  "versionCode": 6,
+  "versionName": "0.4.2",
+  "apk": "PhotoDNA_Studio_v0.4.2.apk",
+  "size": 3515504,
+  "sha256": "65b2f01eda8722fd8409e5191d47a2a17a1a9f6c68236cb0e47c861689b7a60a",
+  "notes": "Look Match pentru tabletă: referință și simulare aliniate la aceeași înălțime, cu cadre egale. Redare detaliată din fotografia sursă până la 2048 px, în loc de imaginea de analiză de 320 px. Preseturile și actualizarea automată sunt păstrate."
 }

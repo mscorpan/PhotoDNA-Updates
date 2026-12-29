@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package": "md.scorpan.photodna",
-  "versionCode": 8,
-  "versionName": "0.4.4",
-  "apk": "PhotoDNA_Studio_v0.4.4.apk",
-  "size": 3515645,
-  "sha256": "a1fa47cbf6f3cca909f373fa057502fa1369ca3a8436c8369bc061d2a7eb2429",
-  "notes": "Meniu lateral pliabil cu iconițe; imaginile se măresc când meniul este restrâns. Comparația rămâne fixată, fără butonul Fixate."
+  "versionCode": 9,
+  "versionName": "0.5.0",
+  "apk": "PhotoDNA_Studio_v0.5.0.apk",
+  "size": 3523908,
+  "sha256": "16d2bc33ecafb398db4cfaddae11627f9a85204226f714ec6568b3f58f8d7379",
+  "notes": "Profiluri Fujifilm X/GFX, autodetectare PTP USB, optimizare specifică modelului. Transfer numai cu proprietăți și sloturi confirmate; backup verificat."
 }
